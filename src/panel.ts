@@ -26,7 +26,16 @@ export function mountPanel(host: DesignVideo.EditorHost, requireGenerationConsen
     project = el<HTMLInputElement>("project");
   el("selection").textContent = host.selectionLabel;
   el("selection").hidden = !host.captureImage;
-  const panel = new DesignVideo.VideoPanel(host);
+  const panel = new DesignVideo.VideoPanel(host, {
+    fetch: (input, init) => {
+      const headers = new Headers(init?.headers);
+      if (String(input).startsWith("https://api.magichour.ai/v1/") && headers.has("Authorization")) {
+        headers.set("X-MagicHour-Source", "adobe-express");
+        init = { ...init, headers };
+      }
+      return fetch(input, init);
+    },
+  });
   let source: Blob | undefined,
     result: Blob | undefined,
     sourceUrl = "",
