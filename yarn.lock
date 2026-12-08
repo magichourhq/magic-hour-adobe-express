@@ -275,12 +275,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@magichourhq/editor-kit@npm:^0.1.5":
-  version: 0.1.5
-  resolution: "@magichourhq/editor-kit@npm:0.1.5"
+"@magichourhq/editor-kit@npm:^0.1.6":
+  version: 0.1.6
+  resolution: "@magichourhq/editor-kit@npm:0.1.6"
   dependencies:
     "@magichourhq/browser-client": "npm:^0.3.10"
-  checksum: 10/45841799acfd73db06e800da9ba52b289ea9695294857a8415b38d4c0a46ad8962a4231983f79f93088a3345473d9c8e1101f0a19d4594eedc1126b9d423a70a
+  checksum: 10/fd3571e606ac994484c7a241a9169e20cda668c2e1f5ca18003036d53ceaa99fcc90aec85e525d77175408550d8d7e3398447812b988a63b6d6217bbbc5cf960
   languageName: node
   linkType: hard
 
@@ -973,7 +973,7 @@ __metadata:
   resolution: "magic-hour-adobe-express@workspace:."
   dependencies:
     "@adobe/ccweb-add-on-sdk-types": "npm:1.40.0"
-    "@magichourhq/editor-kit": "npm:^0.1.5"
+    "@magichourhq/editor-kit": "npm:^0.1.6"
     esbuild: "npm:0.28.2"
     typescript: "npm:7.0.2"
     vite: "npm:^8.3.8"

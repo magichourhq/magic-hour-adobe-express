@@ -8,7 +8,7 @@ export function mountPanel(host: DesignVideo.EditorHost, requireGenerationConsen
   <p class="hint">Your key stays in this session. Generations use your Magic Hour API credits.</p>
   <section aria-label="Starting image"><button id="selection" class="secondary"></button><label class="file-label">Or upload an image<input id="file" type="file" accept="image/png,image/jpeg,image/webp"></label>
   <div id="source" hidden><img id="source-preview" alt="Starting image"><p id="source-name"></p><button id="remove" class="quiet">Remove image</button></div></section>
-  <label>Motion or creative brief<textarea id="prompt" rows="3" maxlength="2000" placeholder="A gentle camera push in. Keep the product steady and the background calm."></textarea></label>
+  <label>Motion or creative brief<textarea id="prompt" rows="3" maxlength="10000" placeholder="A gentle camera push in. Keep the product steady and the background calm."></textarea></label>
   <div class="fields"><label>Duration<select id="duration"><option value="1">1 second</option><option value="3">3 seconds</option><option value="5" selected>5 seconds</option><option value="10">10 seconds</option></select></label><label>Resolution<select id="resolution"><option>480p</option><option>720p</option></select></label></div>
   <label id="ratio-label">Aspect ratio<select id="ratio"><option value="16:9">Landscape · 16:9</option><option value="1:1">Square · 1:1</option><option value="9:16">Portrait · 9:16</option></select></label>
   <p class="hint">LTX 2.5 · muted video. Image inputs keep their original aspect ratio. Loop playback does not guarantee a seamless visual loop.</p>
