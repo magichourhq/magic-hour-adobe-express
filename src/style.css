@@ -4,6 +4,8 @@
   background: #fff;
   font-synthesis: none;
   font-size: 13px;
+  user-select: none;
+  -webkit-user-select: none;
 }
 * {
   box-sizing: border-box;
@@ -18,6 +20,19 @@ body {
   display: flex;
   flex-direction: column;
   gap: 14px;
+}
+.panel img,
+.panel video,
+.panel a,
+.panel button {
+  -webkit-user-drag: none;
+}
+.panel input,
+.panel textarea,
+.panel #status,
+.panel #connection {
+  user-select: text;
+  -webkit-user-select: text;
 }
 .panel .brand {
   font-size: 10px;
@@ -89,6 +104,12 @@ body {
   color: #666879;
   line-height: 1.5;
 }
+.panel #connection.connected {
+  color: #166534;
+}
+.panel #connection.error {
+  color: #8c2430;
+}
 .panel section {
   display: flex;
   flex-direction: column;
@@ -145,6 +166,9 @@ body {
 }
 .panel details button {
   margin: 8px 0;
+}
+.panel details .hint {
+  margin-top: 8px;
 }
 .panel footer {
   display: flex;
